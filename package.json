@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/testimio/custom-actions-examples#readme",
   "devDependencies": {
-    "eslint": "^7.26.0"
+    "eslint": "^10.17.0"
   }
 }
